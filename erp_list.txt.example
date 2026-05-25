@@ -1,0 +1,5 @@
+# 一行一个 ERP；以 # 开头的行将被忽略；同一行可用逗号 / 空格分隔多个 ERP；自动去重去空。
+# 复制为 erp_list.txt 后填充真实名单（已在 .gitignore，不会进仓库）。
+
+zhangsan
+lisi,wangwu

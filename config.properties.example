@@ -1,0 +1,57 @@
+# =============================================================
+# 京 ME 互动卡片广播 - 配置样例
+# 复制本文件为 config.properties 后填入真实值再运行程序。
+# config.properties 已在 .gitignore 中，不会进仓库。
+# =============================================================
+
+# ---------- 应用凭证（开放平台 -> 凭证与基础信息）----------
+
+# 应用 AppKey，开放平台创建应用后获得
+appKey=YOUR_APP_KEY
+
+# 应用 AppSecret，与 AppKey 一起用于换 appAccessToken；高敏感，谨慎扩散
+appSecret=YOUR_APP_SECRET
+
+# 开放团队 ID，申请 API 调用权限或上线机器人后自动分配，用于换 teamAccessToken
+openTeamId=YOUR_OPEN_TEAM_ID
+
+# ---------- 机器人（开放平台 -> 机器人）----------
+
+# 机器人 ID，发送消息时必填
+robotId=YOUR_ROBOT_ID
+
+# ---------- 接收方租户 ----------
+
+# 可选值：
+#   CN.JD.GROUP  国内
+#   TH.JD.GROUP  泰国
+#   ID.JD.GROUP  印尼
+#   SF.JD.GROUP  赛夫
+# 自测时可改成 CN.JD.GROUP 给自己发，正式群发改成 SF.JD.GROUP
+tenantId=SF.JD.GROUP
+
+# ---------- 卡片配置（卡片平台搭建并发布后获得）----------
+
+# 模板卡片 ID
+# 用平台标准模板时填 templateMsgCard
+# 用自建卡片时填卡片平台分配的真实 ID
+templateCardId=YOUR_TEMPLATE_CARD_ID
+
+# 模板卡片版本号
+# 自建卡片必填，例如 0.0.1；用 templateMsgCard 时可留空
+templateCardVersion=0.0.1
+
+# 模板卡片变量（JSON 字符串）
+# 卡片绑定了变量时在这里传值，例如：{"title":"重要通知","link":"https://..."}
+# 没有变量保持 {} 即可
+templateCardVariable={}
+
+# 是否需要重新加载卡片数据
+# 千人千面卡片设为 true；同一张卡发给所有人设为 false
+reload=false
+
+# ---------- 名单文件 ----------
+
+# ERP 名单文件路径，可用相对路径或绝对路径
+# 一行一个 ERP，# 开头的行被忽略，同一行可用逗号或空格分隔多个 ERP
+erpFile=erp_list.txt
